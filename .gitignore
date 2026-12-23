@@ -1,0 +1,8 @@
+node_modules/
+delivery/
+*.h264
+*.wav
+*.mp4
+test*.jpg
+log.json
+__pycache__/
